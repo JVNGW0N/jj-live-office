@@ -1,0 +1,1052 @@
+{
+    "schema_version":  "1.0",
+    "studio_name":  "EMPED · JJ LIVE OFFICE",
+    "subtitle":  "총괄 디렉터 AI + 12개 정예 서브에이전트 팀 (구 #07 아카이브 · 모션 파이프라인 전담 본부 #M0~#M3 단일화)",
+    "updated_at":  "2026-12-06T17:15:10+09:00",
+    "zones":  [
+                  {
+                      "id":  "command_bridge",
+                      "code":  "01",
+                      "tag":  "BRIDGE",
+                      "kr_name":  "총괄 지휘실",
+                      "accent":  "#E5392D",
+                      "x":  20,
+                      "y":  20,
+                      "w":  360,
+                      "h":  240
+                  },
+                  {
+                      "id":  "asset_atelier",
+                      "code":  "02",
+                      "tag":  "PHASE 1 · ASSET",
+                      "kr_name":  "3D 에셋 아틀리에",
+                      "accent":  "#F59E0B",
+                      "x":  20,
+                      "y":  282,
+                      "w":  360,
+                      "h":  458
+                  },
+                  {
+                      "id":  "integration_lab",
+                      "code":  "03",
+                      "tag":  "PHASE 2 · IN-GAME",
+                      "kr_name":  "인게임 통합 · UI · 모션 연구실",
+                      "accent":  "#3B82F6",
+                      "x":  404,
+                      "y":  20,
+                      "w":  416,
+                      "h":  720
+                  },
+                  {
+                      "id":  "ops_lounge",
+                      "code":  "04",
+                      "tag":  "OPS \u0026 LOUNGE",
+                      "kr_name":  "관제실 · 스튜디오 라운지",
+                      "accent":  "#06B6D4",
+                      "x":  844,
+                      "y":  20,
+                      "w":  296,
+                      "h":  720
+                  }
+              ],
+    "agents":  [
+                   {
+                       "id":  "director",
+                       "code":  "#00",
+                       "name":  "총괄 디렉터 AI",
+                       "role_tag":  "EXECUTIVE DIRECTOR · AUDIT \u0026 MERGE",
+                       "zone":  "command_bridge",
+                       "model":  "GEMINI 4 NEON",
+                       "shirt":  "#E5392D",
+                       "status":  "shipped",
+                       "gate":  "director_audit_all",
+                       "current_task":  "R\u0026R 전수 통폐합 완료: 구 #07 아카이브 + 4개 프롬프트 권한 경계선 확립 + 13개 정예 부서 단일 지휘 체계 가동",
+                       "speech":  "구 #07 모션구현팀 아카이브 및 권한 중복 0% 조직 개편 완료! 모션·리타겟·전투프레임은 #M0 모션 디렉터 본부로 단일 위임합니다.",
+                       "allowlist":  [
+                                         "staging/*/04_review/verdict.json",
+                                         "emped Git 브랜치 생성 · 승인 후 통합 병합",
+                                         "tools/director_audit_all.ps1"
+                                     ],
+                       "deliverables":  [
+                                            "서브에이전트 R\u0026R 전수 감사 및 통폐합 완료 (구 #07 아카이브 · #00/#02/#05/#09 경계선 명문화 · 13부서 체제)",
+                                            "모션 파이프라인 전담 본부 4인 (#M0 모션 디렉터 + #M1~#M3 워커) 공식 편입 및 서브에이전트 등록",
+                                            "jungwon/restore-body-skills-ult-agile@0c8df79 전 게이트 PASS (ACI 13/13 · 전투 69/69 · 3체형 실입력 12/12 · UI 66/66)",
+                                            "Phase 2 통합 APPROVE (verdict.json 기록 · feat/modular-v2-integration 커밋)",
+                                            "총괄 디렉터 권한 상향 v2.0 및 3+1 신규 팀 편성 완료",
+                                            "Blender 4.5.10 LTS + Python 3.13.17 풀스택 검증 (미설치 도구 0건)",
+                                            "PG-5~PG-7 결정론적 코드 게이트 및 원클릭 감사 도구 구축"
+                                        ],
+                       "desk":  {
+                                    "x":  38,
+                                    "y":  74,
+                                    "w":  202,
+                                    "h":  166,
+                                    "layout":  "vertical"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "role1",
+                       "code":  "#01",
+                       "name":  "이미지생성팀",
+                       "role_tag":  "RECRAFT.AI · T-POSE REF",
+                       "zone":  "asset_atelier",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#F59E0B",
+                       "status":  "shipped",
+                       "gate":  "PG-1",
+                       "current_task":  "여성 카툰 캐주얼 v3: T포즈 바디 3종 + 목 없는 헤드 5종(8장) 생성·검수 완료",
+                       "speech":  "바디 3종과 목 없는 헤드 5종 총 8장 생성 및 통합 리뷰 시트 완성했습니다!",
+                       "allowlist":  [
+                                         "staging/\u003cjob_id\u003e/01_ref_images/"
+                                     ],
+                       "deliverables":  [
+                                            "여성 카툰 v3 레퍼런스 8장 (바디3+목없는헤드5)",
+                                            "남/녀 10종 투명 눈 프린팅 스티커 PNG (emped/assets/textures/eyes/)",
+                                            "Aside 비직장 프로필(tripo1: 정케 TRIPO) Recraft 세션 연동 확인",
+                                            "u0 직장 프로필 영구 차단 이중 가드 적용"
+                                        ],
+                       "desk":  {
+                                    "x":  42,
+                                    "y":  336,
+                                    "w":  316,
+                                    "h":  116,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-05T13:33:44+09:00"
+                   },
+                   {
+                       "id":  "role2",
+                       "code":  "#02",
+                       "name":  "3D 모델링팀",
+                       "role_tag":  "TRIPO3D · 26-PART MODULAR GLB",
+                       "zone":  "asset_atelier",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#EA580C",
+                       "status":  "shipped",
+                       "gate":  "PG-2",
+                       "current_task":  "고폴리곤(19K) 카툰 가발 10종 Tripo3D H3.5 + 8K 추출 10/10 완료 (잔액 21,111cr)",
+                       "speech":  "AAA 퀄리티 19K 고폴리곤 카툰 가발 10종 전부 뽑아냈습니다! 잔액 21,111 크레딧!",
+                       "allowlist":  [
+                                         "staging/\u003cjob_id\u003e/02_models/"
+                                     ],
+                       "deliverables":  [
+                                            "고폴리곤(19K) 카툰 가발 10종 원시 GLB (Tripo H3.5 8K)",
+                                            "여성 카툰 v3 원시 GLB 8종 (H3.5 8K, 잔액 21,911cr)",
+                                            "26종 모듈형 GLB 산출 (01_bodies 6 · 02_heads 10 · 03_wigs 10)",
+                                            "전 바디 54~55본 mixamorig_Neck 소켓 확인"
+                                        ],
+                       "desk":  {
+                                    "x":  42,
+                                    "y":  468,
+                                    "w":  316,
+                                    "h":  116,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-05T16:50:58+09:00"
+                   },
+                   {
+                       "id":  "role3",
+                       "code":  "#03",
+                       "name":  "웹 프리뷰팀",
+                       "role_tag":  "360° T-POSE WEB VIEWER",
+                       "zone":  "asset_atelier",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#D97706",
+                       "status":  "shipped",
+                       "gate":  "PG-3",
+                       "current_task":  "Side-by-Side T-포즈 웹 뷰어 생성기 준비 완료",
+                       "speech":  "새 GLB 올라오면 바로 360° 웹 프리뷰 띄워드릴게요!",
+                       "allowlist":  [
+                                         "staging/\u003cjob_id\u003e/03_web_preview/"
+                                     ],
+                       "deliverables":  [
+                                            "gen_tpose_web_preview.ps1 상대경로화 및 emped 보호 가드 검증"
+                                        ],
+                       "desk":  {
+                                    "x":  42,
+                                    "y":  600,
+                                    "w":  316,
+                                    "h":  116,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-04T22:14:00+09:00"
+                   },
+                   {
+                       "id":  "role5",
+                       "code":  "#05",
+                       "name":  "모델링 병합팀",
+                       "role_tag":  "BASE MESH · 55-BONE WEIGHTS · NECK/WIG SOCKETS",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#3B82F6",
+                       "status":  "standby",
+                       "gate":  "PG-5",
+                       "current_task":  "권한 경계선 확정: T-Pose/A-Pose 55본 베이스 .glb·웨이트·목/가발 소켓 정합 전담 (#M0→#M2 인계)",
+                       "speech":  "AAA 19K 고폴리곤 카툰 가발 10종 남녀 10헤드 100페어 완벽 밀착 완료했습니다!",
+                       "allowlist":  [
+                                         "emped/assets/models/modular/",
+                                         "emped/scripts/rig/modular_avatar_assembler.gd",
+                                         "emped/scripts/sd_character_rig.gd",
+                                         "emped/scripts/body_morph_data.gd",
+                                         "emped/scripts/character_style_data.gd",
+                                         "staging/\u003cjob_id\u003e/05_integration/"
+                                     ],
+                       "deliverables":  [
+                                            "고폴리곤 카툰 가발 10종 통합 (max 51,719 tris \u003c= 65K)",
+                                            "여성 카툰 v3 정규화 8종 + 캘리브레이션 JSON (40,414 tris)",
+                                            "10종 헤어 전면 교정 v4.0.0 (PG-5 PASS)",
+                                            "기린목 해소 v3.1.0 (PG-5 PASS)",
+                                            "7.5~8등신 머리 축소 + 10종 가발 360° 모발 캡/파편제거 (30/30 PASS · APPROVE)",
+                                            "26종 GLB 목라인 정합(0.88~1.00) \u0026 구형 모델 8종 대체 (PG-5 PASS · APPROVE)",
+                                            "PG-5 베이스라인 목라인 정밀 계측 완료 (바디 반경 0.050~0.081 vs 헤드 0.172~0.182)",
+                                            "서브에이전트 modeling-integration-team 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  426,
+                                    "y":  76,
+                                    "w":  372,
+                                    "h":  170,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "role6",
+                       "code":  "#06",
+                       "name":  "UI 구현팀",
+                       "role_tag":  "MY PAGE · 3D PREVIEW · KEYBOARD UX",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#8B5CF6",
+                       "status":  "standby",
+                       "gate":  "PG-6",
+                       "current_task":  "PG-6 통과 · #4C 1단위 미세조정 \u0026 #2 기술표/HUD 필살기 안내 복구 완료",
+                       "speech":  "마이페이지 1단위 슬라이더+스텝퍼, 3체형 기술표/HUD Z+XC 필살기 안내 복구, 66개 화면 레이아웃 검증 및 PG-6(EXIT=0)까지 모두 통과했습니다!",
+                       "allowlist":  [
+                                         "emped/scripts/ui/",
+                                         "emped/scripts/ui.gd",
+                                         "emped/scripts/ui_shonen_theme.gd",
+                                         "emped/scripts/custom_fighter_lab.gd",
+                                         "emped/scripts/progression_manager.gd",
+                                         "emped/scripts/emote_gacha_catalog.gd",
+                                         "staging/\u003cjob_id\u003e/06_ui/"
+                                     ],
+                       "deliverables":  [
+                                            "남/녀 10종 Tampo 눈 프린팅 + 눈 간격·높이·크기 실시간 조절 UI (PG-6 PASS · APPROVE)",
+                                            "마이페이지 5탭 UI + 3D 프리뷰 + 키보드 100% + 저장/인매치 연동 (PG-6 PASS · APPROVE)",
+                                            "PG-6 마이페이지 필수 항목·키보드 100%·IP 위생 게이트 구축 완료",
+                                            "서브에이전트 ui-implementation-team 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  426,
+                                    "y":  266,
+                                    "w":  372,
+                                    "h":  170,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T02:25:11+09:00"
+                   },
+                   {
+                       "id":  "role8",
+                       "code":  "#08",
+                       "name":  "라이브 오피스 관제팀",
+                       "role_tag":  "LIVE TELEMETRY · SSE DASHBOARD",
+                       "zone":  "ops_lounge",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#06B6D4",
+                       "status":  "shipped",
+                       "gate":  "LIVE-SSE",
+                       "current_task":  "13개 정예 부서 체제 라이브 오피스 반영 완료 (구 #07 은퇴 · #M0~#M3 단일화 · GitHub Pages \u0026 실시간 터널 동기화)",
+                       "speech":  "중복 0% 13개 정예 부서 체제로 2.5D 라이브 오피스와 GitHub Pages·실시간 터널까지 동기화 완료했습니다!",
+                       "allowlist":  [
+                                         "JJ PROJECT/live_office/",
+                                         "JJ PROJECT/tools/office_update.ps1"
+                                     ],
+                       "deliverables":  [
+                                            "14개 부서 2.5D 라이브 오피스 확장 (Motion Pipeline Pod #M0→#M1/#M2/#M3 + 지휘 라인 + 전용 프롭 4종) 및 GitHub Pages 배포",
+                                            "NOTE-105653 이행: 메모함 초기화 + POST /api/clear-commands + 10개 부서 전용 애니메이션·실시간 현황 보드 개편 + GitHub Pages 동기화",
+                                            "외부 공개 링크 2종(Cloudflare 실시간 터널 + GitHub Pages 24h 고정 URL) 구축",
+                                            "JJ Sunlit Atelier 2.5D 아이소메트릭 UI 전면 리디자인 (주간 아틀리에 / 야간 로프트 토글 · 4구역 디오라마 · 산책 아바타 · 팀 독)",
+                                            "실시간 SSE 로컬 대시보드(http://127.0.0.1:4190) 및 office_update.ps1 구축",
+                                            "서브에이전트 live-office-ops-team 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  864,
+                                    "y":  76,
+                                    "w":  256,
+                                    "h":  162,
+                                    "layout":  "vertical"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "role9",
+                       "code":  "#09",
+                       "name":  "게임시스템·밸런스팀",
+                       "role_tag":  "LOCOMOTION · PHYSICS · MACRO HIT-STATES · BALANCE",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#C94A4A",
+                       "status":  "standby",
+                       "gate":  "PG-7",
+                       "current_task":  "권한 경계선 확정: 기본 이동·물리·카메라·5대 피격 거시 상태·밸런스 전담 (공격 프레임·히트박스·캔슬은 #M3 인터페이스 연동)",
+                       "speech":  "역할 경계선 정리 완료! 기본 이동·물리·거시 피격 상태·밸런스를 전담하고 개별 공격 프레임과 히트박스는 #M3와 AttackData로 깔끔히 연동합니다.",
+                       "allowlist":  [
+                                         "emped/scripts/fighter_base.gd",
+                                         "emped/scripts/player.gd",
+                                         "emped/scripts/body_morph_data.gd",
+                                         "emped/scripts/combat/",
+                                         "emped/scripts/battle_arena.gd",
+                                         "emped/docs/jungwon/"
+                                     ],
+                       "deliverables":  [
+                                            "역할 9 지침서 (role9_game_systems_balance.md) 및 서브에이전트 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  426,
+                                    "y":  636,
+                                    "w":  372,
+                                    "h":  120,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "role10",
+                       "code":  "#10",
+                       "name":  "VFX·타격감팀",
+                       "role_tag":  "IMPACT VFX · HIT-STATE CUES · #01 COLLAB",
+                       "zone":  "asset_atelier",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#D97B29",
+                       "status":  "standby",
+                       "gate":  "PG-7",
+                       "current_task":  "AFTER 필름스트립 3건 정밀 VFX 폴리싱 완료 (TRAIL/HELPER/CTRL CHK=0)",
+                       "speech":  "#10 VFX·타격감팀 합류! #01 이미지생성팀과 텍스처 협업하고 #09·#07과 판정별 타격감을 맞춥니다!",
+                       "allowlist":  [
+                                         "emped/assets/textures/vfx/",
+                                         "emped/shaders/",
+                                         "emped/scripts/vfx/",
+                                         "emped/docs/jungwon/"
+                                     ],
+                       "deliverables":  [
+                                            "역할 10 지침서 (role10_vfx_impact.md) 및 서브에이전트 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  20,
+                                    "y":  620,
+                                    "w":  360,
+                                    "h":  120,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T04:34:32+09:00"
+                   },
+                   {
+                       "id":  "motion_director",
+                       "code":  "#M0",
+                       "name":  "모션 디렉터",
+                       "role_tag":  "SUBAGENT MOTION DIRECTOR · PIPELINE LEAD",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 NEON",
+                       "shirt":  "#0E9F8B",
+                       "status":  "standby",
+                       "gate":  "MP-0",
+                       "current_task":  "구 #07 고유 규칙 흡수 및 [PG-7]·60fps 3D 필름스트립 게이트 이관 완료 · 모션 파이프라인 독점 지휘 대기",
+                       "speech":  "모션 파이프라인 총괄 디렉터 편입 완료! 액션 기획 의도만 주시면 탐색·변환(#M1)→리타겟(#M2)→전투프레임(#M3)까지 검증해 압축 보고합니다.",
+                       "allowlist":  [
+                                         "JJ PROJECT/prompts/subagent_motion_director.md",
+                                         "staging/\u003cjob_id\u003e/motion_pipeline/",
+                                         "emped/docs/jungwon/"
+                                     ],
+                       "deliverables":  [
+                                            "[SubAgent_Motion_Director] 지휘 체계·기술 명세 템플릿·3단계 검수 게이트 공식 등록",
+                                            "산하 3종 워커(#M1 Converter → #M2 Retargeter → #M3 Combat Integrator) 파이프라인 연결"
+                                        ],
+                       "desk":  {
+                                    "x":  864,
+                                    "y":  260,
+                                    "w":  256,
+                                    "h":  130,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "motion_converter",
+                       "code":  "#M1",
+                       "name":  "모션 컨버터",
+                       "role_tag":  "CMP/FBX/BVH · Y-UP/-Z AXIS · BLENDER CLI",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#0284C7",
+                       "status":  "standby",
+                       "gate":  "MP-1",
+                       "current_task":  "CMP/CMR·Mixamo·FBX/BVH 모션 탐색 및 joints2bvh·Blender CLI Y-Up/-Z Forward 정규화 대기",
+                       "speech":  "AnimationGPT CMP/BVH/FBX 후보 Top 3~5 선별부터 더미 메쉬 제거·Godot 4 좌표축 정규화(.glb)까지 바로 가동할 준비 완료!",
+                       "allowlist":  [
+                                         "JJ PROJECT/prompts/agent_motion_converter.md",
+                                         "staging/\u003cjob_id\u003e/motion_pipeline/01_converted/",
+                                         "emped/assets/models/animations/"
+                                     ],
+                       "deliverables":  [
+                                            "[Agent_Motion_Converter] 포맷 변환·In-Place/Root Motion 좌표계 정규화 명세 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  864,
+                                    "y":  400,
+                                    "w":  256,
+                                    "h":  110,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T16:42:16+09:00"
+                   },
+                   {
+                       "id":  "godot_retargeter",
+                       "code":  "#M2",
+                       "name":  "Godot 리타게터",
+                       "role_tag":  "SKELETONPROFILE HUMANOID · BONEMAP · .TRES",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#16A34A",
+                       "status":  "standby",
+                       "gate":  "MP-2",
+                       "current_task":  "Godot 4 SkeletonProfileHumanoid 본 매핑·Rest Fixer 축 교정·공용 AnimationLibrary(.tres) 패키징 대기",
+                       "speech":  "55본 mixamorig 대상 스켈레톤에 오차 0으로 BoneMap 리타게팅하고 재사용 가능한 AnimationLibrary(.tres)로 패키징합니다!",
+                       "allowlist":  [
+                                         "JJ PROJECT/prompts/agent_godot_retargeter.md",
+                                         "emped/assets/models/animations/",
+                                         "emped/scripts/rig/motion_library_loader.gd",
+                                         "emped/scripts/rig/rig_dispatcher.gd",
+                                         "emped/scripts/rig/emote_animator.gd",
+                                         "staging/\u003cjob_id\u003e/motion_pipeline/02_retargeted/"
+                                     ],
+                       "deliverables":  [
+                                            "[Agent_Godot_Retargeter] Godot 4 BoneMap·Rest Pose 교정·AnimationLibrary 패키징 명세 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  864,
+                                    "y":  520,
+                                    "w":  256,
+                                    "h":  110,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   },
+                   {
+                       "id":  "combat_integrator",
+                       "code":  "#M3",
+                       "name":  "전투 연동팀",
+                       "role_tag":  "STARTUP/ACTIVE/RECOVERY/CANCEL · GDSCRIPT",
+                       "zone":  "integration_lab",
+                       "model":  "GEMINI 4 HYDROGEN",
+                       "shirt":  "#E11D48",
+                       "status":  "standby",
+                       "gate":  "MP-3",
+                       "current_task":  "선딜·판정·후딜·캔슬 60FPS 프레임 분할 및 AttackData Resource·상태머신·히트박스 GDScript 연동 대기",
+                       "speech":  "리타겟 모션의 타격 정점 기준으로 Startup/Active/Recovery/Cancel 프레임을 설계하고 히트박스·히트스톱·선입력까지 코드로 연동합니다!",
+                       "allowlist":  [
+                                         "JJ PROJECT/prompts/agent_combat_integrator.md",
+                                         "emped/scripts/modules/moves/",
+                                         "emped/scripts/rig/combat_motion_choreographer.gd",
+                                         "emped/scripts/jungwon_combo_profile.gd",
+                                         "emped/scripts/fighter_base.gd",
+                                         "emped/docs/jungwon/"
+                                     ],
+                       "deliverables":  [
+                                            "[Agent_Combat_Integrator] 4단계 전투 프레임 타임라인·Data-Driven Resource 연동 명세 등록 완료"
+                                        ],
+                       "desk":  {
+                                    "x":  864,
+                                    "y":  640,
+                                    "w":  256,
+                                    "h":  110,
+                                    "layout":  "wide"
+                                },
+                       "updated_at":  "2026-12-06T17:15:10+09:00"
+                   }
+               ],
+    "command_logs":  [
+
+                     ],
+    "activity_feed":  [
+                          {
+                              "id":  "ev_rr_reorg_13teams",
+                              "time":  "17:15:10",
+                              "timestamp":  "2026-12-06T17:15:10+09:00",
+                              "agent_id":  "director",
+                              "agent_name":  "#00 총괄 디렉터 AI",
+                              "level":  "approve",
+                              "message":  "조직 개편 완료: 구 #07 모션구현팀 아카이브(_archived_agents/)·고유 규칙 #M0~#M3 이관·#00/#02/#05/#09 경계선 명문화·13개 정예 부서 체제 전환"
+                          },
+                          {
+                              "id":  "ev_motion_web_14teams",
+                              "time":  "16:42:16",
+                              "timestamp":  "2026-12-06T16:42:16+09:00",
+                              "agent_id":  "role8",
+                              "agent_name":  "#08 라이브 오피스 관제팀",
+                              "level":  "approve",
+                              "message":  "14개 부서 2.5D 라이브 오피스 개편 완료: 모션 파이프라인 전담 Pod(#M0→#M1/#M2/#M3)·지휘 라인·전용 홀로그램 4종 및 GitHub Pages 반영"
+                          },
+                          {
+                              "id":  "ev_motion_pipeline_onboard",
+                              "time":  "16:42:16",
+                              "timestamp":  "2026-12-06T16:42:16+09:00",
+                              "agent_id":  "motion_director",
+                              "agent_name":  "#M0 모션 디렉터",
+                              "level":  "dispatch",
+                              "message":  "격투 모션 파이프라인 전담 본부 4인(#M0 모션 디렉터 · #M1 컨버터 · #M2 Godot 리타게터 · #M3 전투 연동팀) 공식 편입 완료 · 실전 대기"
+                          },
+                          {
+                              "id":  "ev_cf04945d",
+                              "time":  "07:31:32",
+                              "timestamp":  "2026-12-06T07:31:32+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 1C 60초 최종 마감+추가지시 100% 완료: 6종 헤어 이마관통 0% + 여테크웨어 포슬린피치 + 최종 2시트 검수 통과 (AWAITING_DIRECTOR_REVIEW)"
+                          },
+                          {
+                              "id":  "ev_5636b2af",
+                              "time":  "07:28:04",
+                              "timestamp":  "2026-12-06T07:28:04+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 1C 60초 최종 마감: hair_02/03/05 앞머리 이마 관통 0% 보정 + 재검증"
+                          },
+                          {
+                              "id":  "ev_8f3bd7d8",
+                              "time":  "07:24:39",
+                              "timestamp":  "2026-12-06T07:24:39+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1C 완료: 8통합캐릭터 + 6멀티뷰헤어(48페어) + 구형모델 완전삭제 + 최종 실렌더·MyPage 검증 완료 (AWAITING_DIRECTOR_REVIEW)"
+                          },
+                          {
+                              "id":  "ev_2019ac84",
+                              "time":  "07:15:58",
+                              "timestamp":  "2026-12-06T07:15:58+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1C (Final): 멀티뷰 볼륨 헤어 6종 통합 + 48페어 정합 + 구형 모델 삭제 + 최종 MyPage 실렌더 검증"
+                          },
+                          {
+                              "id":  "ev_45c76771",
+                              "time":  "06:45:33",
+                              "timestamp":  "2026-12-06T06:45:33+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1B Part 1 완료: 전체 8종 통합 캐릭터(남3+여3+테크웨어2) 통합·검증 완료 (Phase 1C 대기)"
+                          },
+                          {
+                              "id":  "ev_37b7466d",
+                              "time":  "06:42:01",
+                              "timestamp":  "2026-12-06T06:42:01+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1B Part 1: 통합 남성 3종 + 테크웨어(여/남) 55본 정규화 및 FaceMat 검증"
+                          },
+                          {
+                              "id":  "ev_8601c082",
+                              "time":  "06:40:15",
+                              "timestamp":  "2026-12-06T06:40:15+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1A 완료: 여성 통합 3종 + FaceMat 5페이스 + 55본 전투모션 100% 검증 완료 (Phase 1B 대기)"
+                          },
+                          {
+                              "id":  "ev_c7b609b7",
+                              "time":  "06:24:24",
+                              "timestamp":  "2026-12-06T06:24:24+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 1A: 통합 여성 3종 리깅 정규화 + FaceMat UV 오버레이 + Unified 로더 구현"
+                          },
+                          {
+                              "id":  "ev_ff7912bf",
+                              "time":  "06:06:47",
+                              "timestamp":  "2026-12-06T06:06:47+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 0 완료: 100% 매트 스트리노바 셀 셰이더 + UV 페이스 오버레이 완료 (Phase 1 대기)"
+                          },
+                          {
+                              "id":  "ev_7c331679",
+                              "time":  "06:03:47",
+                              "timestamp":  "2026-12-06T06:03:47+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Clean-Slate Phase 0: 100% 매트 스트리노바 셀 셰이더(번들거림 제거) + 통합 헤드 UV 페이스 오버레이 지원"
+                          },
+                          {
+                              "id":  "ev_379e61a0",
+                              "time":  "05:58:25",
+                              "timestamp":  "2026-12-06T05:58:25+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 9-B S+ 마감 완료: 날렵이 어퍼컷 3종 정면 요 보정 + wall_splat 정면 평면 스플랫(±X 양팔 펼침) · 3D 육안검수 \u0026 PG-7 통과"
+                          },
+                          {
+                              "id":  "ev_4eb0e22b",
+                              "time":  "05:57:43",
+                              "timestamp":  "2026-12-06T05:57:43+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 9-B S+ 마감: 날렵이 어퍼컷 3종 정면 요 보정 + wall_splat 정면 평면 스플랫 \u0026 양팔 ±X 펼침"
+                          },
+                          {
+                              "id":  "ev_ead242db",
+                              "time":  "05:53:42",
+                              "timestamp":  "2026-12-06T05:53:42+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 9 완료: 날렵이 전 16종 모션 실모캡 전면 개편(보통이급 정면 가독성·VXC 실모캡 어퍼컷) + 8대 피격상황별 실루엣 완전 개편 · 3D 필름스트립 육안검수 \u0026 PG-7 통과"
+                          },
+                          {
+                              "id":  "ev_a951443a",
+                              "time":  "05:46:13",
+                              "timestamp":  "2026-12-06T05:46:13+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "긴급 3대 과제 완료 (#4 E버튼 완전삭제·ZXC통합 + #2 풀모션 콤보 큐잉 + #5 전 상황 피격 디스패치, 21/21 PASS)"
+                          },
+                          {
+                              "id":  "ev_4f9d03c4",
+                              "time":  "05:39:10",
+                              "timestamp":  "2026-12-06T05:39:10+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 9 착수: 날렵이 전 16개 모션 전면 개편(보통이급 정면 가독성) + 8대 피격상황별 실루엣 완전 개편"
+                          },
+                          {
+                              "id":  "ev_30feace5",
+                              "time":  "05:39:09",
+                              "timestamp":  "2026-12-06T05:39:09+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "긴급 3대 과제: #4 E버튼 완전삭제·ZXC통합 + #2 격투게임 풀모션 콤보 큐잉 + #5 전 상황 피격모션 정밀 디스패치"
+                          },
+                          {
+                              "id":  "ev_bed0bca5",
+                              "time":  "05:16:09",
+                              "timestamp":  "2026-12-06T05:16:09+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2B Part 2 완료: 전체 13종 Strinova v4 에셋(5헤드+8가발) 통합·v9 최종 쇼케이스 검증 완료 (AWAITING_DIRECTOR_REVIEW)"
+                          },
+                          {
+                              "id":  "ev_bd358271",
+                              "time":  "05:11:26",
+                              "timestamp":  "2026-12-06T05:11:26+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2B Part 2: Strinova v4 가발 05/06/09/10 Blender 정규화·UV2 베이크 + v9 최종 쇼케이스 검증"
+                          },
+                          {
+                              "id":  "ev_6c6f8088",
+                              "time":  "05:03:54",
+                              "timestamp":  "2026-12-06T05:03:54+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2B Part 1 완료: 여성 목길이/무턱 100% 교정 + 헤드 측면주름 제거 + Strinova 가발 01~04 통합 (AWAITING_DIRECTOR_REVIEW)"
+                          },
+                          {
+                              "id":  "ev_f0bd9dfc",
+                              "time":  "04:52:59",
+                              "timestamp":  "2026-12-06T04:52:59+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2B Part 1: 헤드 90° 측면 핀능선/턱선 마감 + 신규 Strinova 가발 01~04 정규화·캐비티정리·UV2 통합 착수"
+                          },
+                          {
+                              "id":  "ev_203bf772",
+                              "time":  "04:48:06",
+                              "timestamp":  "2026-12-06T04:48:06+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2A 완료: Strinova/Genshin/ZZZ 신규 여성 헤드 5종 통합 · 0% 잔상 눈 커스텀 · UV2 스무스 노멀 · v7 2시트 검증 통과 · Phase 2B 대기"
+                          },
+                          {
+                              "id":  "ev_ed832b1c",
+                              "time":  "04:38:09",
+                              "timestamp":  "2026-12-06T04:38:09+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 8-B 완료: Balanced ZX·Heavy X2/ZX 전방 코일 해머 예비동작 교정 \u0026 라벨 동기화 + 3D 필름스트립 육안검수 · PG-7 통과"
+                          },
+                          {
+                              "id":  "ev_1f9ec130",
+                              "time":  "04:36:56",
+                              "timestamp":  "2026-12-06T04:36:56+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 2A: Strinova/Genshin/ZZZ 신규 여성 헤드 5종 정규화 · 눈/눈썹 클린 인페인팅 · UV2 스무스 노멀 · 100% 눈 커스텀 검증 착수"
+                          },
+                          {
+                              "id":  "ev_aa1510f7",
+                              "time":  "04:34:32",
+                              "timestamp":  "2026-12-06T04:34:32+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "AFTER 필름스트립 3건 정밀 VFX 폴리싱 완료 (TRAIL/HELPER/CTRL CHK=0)"
+                          },
+                          {
+                              "id":  "ev_17e690d2",
+                              "time":  "04:34:21",
+                              "timestamp":  "2026-12-06T04:34:21+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "필름스트립 3종 마감 완료 (흑백 스피드라인 0.0 완전제거 + 날렵이 VXC 고도 밀착 + 평범이 ZX 미니호프, 20/20 PASS)"
+                          },
+                          {
+                              "id":  "ev_54d8231d",
+                              "time":  "04:33:10",
+                              "timestamp":  "2026-12-06T04:33:10+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 8-B 마감: Balanced ZX \u0026 Heavy X2/ZX 만세·기지개 예비동작 → 전방 코일 해머 포즈 교정 및 라벨 동기화"
+                          },
+                          {
+                              "id":  "ev_125cea18",
+                              "time":  "04:32:32",
+                              "timestamp":  "2026-12-06T04:32:32+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "AFTER 필름스트립 육안 검수 기반 3건 정밀 VFX 폴리싱 (vfx_blade_trail.gd, vfx_helper.gd)"
+                          },
+                          {
+                              "id":  "ev_f4036f3a",
+                              "time":  "04:32:28",
+                              "timestamp":  "2026-12-06T04:32:28+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "필름스트립 육안 검수 3종 초정밀 마감 (스피드라인 0.0 완전제거 + 날렵이 VXC 고도 밀착 + 평범이 ZX 공중 미니호프)"
+                          },
+                          {
+                              "id":  "ev_b25db28a",
+                              "time":  "04:24:55",
+                              "timestamp":  "2026-12-06T04:24:55+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "Phase 2 완료: 본-페어 리본 궤적 \u0026 3D 접점 타격/지면 크레이터 연결 및 20/20 회귀 PASS"
+                          },
+                          {
+                              "id":  "ev_ab464b8d",
+                              "time":  "04:21:31",
+                              "timestamp":  "2026-12-06T04:21:31+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 8 완료: 3체형 공중어퍼·바운드내려찍기·뚱이 5종땅찍기·콤보연속성 전면개편 + 3D 필름스트립 육안검수 통과 · PG-7 통과"
+                          },
+                          {
+                              "id":  "ev_05fc6d10",
+                              "time":  "04:18:29",
+                              "timestamp":  "2026-12-06T04:18:29+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "Phase 2: sd_character_rig.gd 및 fighter_base.gd 본-페어 리본 궤적·3D 접점 타격 VFX 연결"
+                          },
+                          {
+                              "id":  "ev_72931564",
+                              "time":  "04:17:18",
+                              "timestamp":  "2026-12-06T04:17:18+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "필살기 실구현 전면 개편 완료 (IME Q + E 진필살기 + 5.2m 자동추적/컷인/줌 + 흑백스피드라인 절제 + 마이페이지 5탭 스킬 실전 연동, 20/20 PASS)"
+                          },
+                          {
+                              "id":  "ev_3b108e85",
+                              "time":  "04:16:11",
+                              "timestamp":  "2026-12-06T04:16:11+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "Phase 1 완료: 본 추적 리본 궤적 \u0026 3D 접점 타격 VFX 오버홀 (Phase 2 연결 대기)"
+                          },
+                          {
+                              "id":  "ev_74fc7abf",
+                              "time":  "04:12:22",
+                              "timestamp":  "2026-12-06T04:12:22+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 1 완료: Strinova/Genshin/ZZZ 화면공간 고정픽셀 아웃라인 \u0026 카툰 Cel 셰이더 업그레이드 · 1m~13m 실렌더 검증 통과 · Phase 2 대기"
+                          },
+                          {
+                              "id":  "ev_7c98cec0",
+                              "time":  "04:08:01",
+                              "timestamp":  "2026-12-06T04:08:01+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "Phase 1: Strinova/Genshin/ZZZ 화면공간 고정픽셀 아웃라인 \u0026 카툰 Cel 셰이더 업그레이드 착수"
+                          },
+                          {
+                              "id":  "ev_7af10db0",
+                              "time":  "04:07:21",
+                              "timestamp":  "2026-12-06T04:07:21+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "Phase 1: 본 추적 리본 트레일 및 3D 접점 타격 VFX 오버홀 착수"
+                          },
+                          {
+                              "id":  "ev_09ab7b9a",
+                              "time":  "04:07:07",
+                              "timestamp":  "2026-12-06T04:07:07+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "URGENT: 3체형 공중어퍼·바운드내려찍기·땅찍기 물리정직성 및 콤보연속성 전면개편"
+                          },
+                          {
+                              "id":  "ev_dda7f514",
+                              "time":  "04:07:04",
+                              "timestamp":  "2026-12-06T04:07:04+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "필살기 실구현 전면 개편 (IME Q 물리키 + E 진필살기 + 자동추적/컷인/연출 + 충격프레임 절제 + 마이페이지 스킬 연동)"
+                          },
+                          {
+                              "id":  "ev_347cb646",
+                              "time":  "03:22:56",
+                              "timestamp":  "2026-12-06T03:22:56+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "v6 최종 100점 마감 완료: 02_soft W/H=0.90·턱밑곡면·눈-10% · 민머리 이마점 0% · 남성 가발 눈관통 0% · 2시트 검증 완료 · PR #3 승인 상정"
+                          },
+                          {
+                              "id":  "ev_6a962e7a",
+                              "time":  "03:19:38",
+                              "timestamp":  "2026-12-06T03:19:38+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "v5→v6 최종 90초 마감: 02_soft 비율/턱밑곡선/눈스케일 교정 · 민머리 이마점 0% · 남성 가발 눈관통 0% 보정"
+                          },
+                          {
+                              "id":  "ev_2764ec78",
+                              "time":  "03:09:24",
+                              "timestamp":  "2026-12-06T03:09:24+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "v5 여성 헤드 5종 기괴함 100% 박멸 · 진짜 카툰/애니메 코·눈·입선·볼터치·눈썹 전면 재조형 및 2시트 육안 검증 완료 · 총괄 검수 상정"
+                          },
+                          {
+                              "id":  "ev_e43f3f40",
+                              "time":  "03:00:16",
+                              "timestamp":  "2026-12-06T03:00:16+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "v5 여성 헤드 5종 기괴함 100% 박멸 · 진짜 카툰/애니메 코·눈·입·볼터치·눈썹 전면 재조형 착수"
+                          },
+                          {
+                              "id":  "ev_d37bb6c7",
+                              "time":  "02:46:51",
+                              "timestamp":  "2026-12-06T02:46:51+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "98→100 초고속 마감 완료: 90° 목-턱 라인 \u0026 민머리 눈썹 +2.2mm 스탠드오프 재검증 완료 · 총괄 검수 상정"
+                          },
+                          {
+                              "id":  "ev_fe14e34d",
+                              "time":  "02:41:40",
+                              "timestamp":  "2026-12-06T02:41:40+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "#2 전 체형 필살기 복구(E/Q/Z+XC) + #1/#5 모션 다양화 13종 매핑 완료 (디렉터 검수 대기)"
+                          },
+                          {
+                              "id":  "ev_de967535",
+                              "time":  "02:37:23",
+                              "timestamp":  "2026-12-06T02:37:23+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "98→100 초고속 마감: 90도 턱-목 라인 정밀 점검 및 눈썹 상단 오프셋(+2.2mm) 보정"
+                          },
+                          {
+                              "id":  "ev_ac653145",
+                              "time":  "02:35:32",
+                              "timestamp":  "2026-12-06T02:35:32+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "카툰 Cel-Shading v4 + 전신/헤드/가발 무크랙 외곽선 + 여성 헤드 5종 0.845x 비율·참고이미지 정합 · 3시트 실렌더 검증 완료 · 총괄 검수 상정"
+                          },
+                          {
+                              "id":  "ev_e14c3c57",
+                              "time":  "02:29:18",
+                              "timestamp":  "2026-12-06T02:29:18+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "Phase 7 완료: 뚱이 스톰프 굳음 0% 수정 + 3체형 신규 모션 13종·복구 2종·ground_pound 16종 실측 보정 완료 · PG-7 통과"
+                          },
+                          {
+                              "id":  "ev_410910fb",
+                              "time":  "02:25:11",
+                              "timestamp":  "2026-12-06T02:25:11+09:00",
+                              "agent_id":  "role6",
+                              "agent_name":  "#06 UI 구현팀",
+                              "level":  "info",
+                              "message":  "#4C 1단위 미세조정 + #2 기술표/HUD 필살기 복구 + test_ui_layout 66/66 통과 + PG-6 EXIT=0 완료"
+                          },
+                          {
+                              "id":  "ev_96fd4651",
+                              "time":  "02:22:31",
+                              "timestamp":  "2026-12-06T02:22:31+09:00",
+                              "agent_id":  "role7",
+                              "agent_name":  "#07 모션구현팀",
+                              "level":  "info",
+                              "message":  "작업1 뚱이 스톰프 굳음 수정 + 작업2 3체형 신규 모션 13종 세분화 및 본 피크 실측 보정"
+                          },
+                          {
+                              "id":  "ev_ace77721",
+                              "time":  "02:22:18",
+                              "timestamp":  "2026-12-06T02:22:18+09:00",
+                              "agent_id":  "role9",
+                              "agent_name":  "#09 게임시스템·밸런스팀",
+                              "level":  "info",
+                              "message":  "#2 전 체형 필살기 복구(E/Q/Z+XC) + #1/#5 모션 다양화 13종 매핑 + #6 도구 요청 진행 중"
+                          },
+                          {
+                              "id":  "ev_d21bd551",
+                              "time":  "02:22:06",
+                              "timestamp":  "2026-12-06T02:22:06+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "ZXC 3종 초필살기 VFX 점검/보완 완료 및 #10 희망 오픈소스 도구 요청 보고"
+                          },
+                          {
+                              "id":  "ev_7d81e5f6",
+                              "time":  "02:21:12",
+                              "timestamp":  "2026-12-06T02:21:12+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "진짜 카툰 Cel-Shading + 전신/헤드/가발 외곽선 + 여성 헤드 5종 참고이미지 정합 착수"
+                          },
+                          {
+                              "id":  "ev_2f74c73c",
+                              "time":  "02:21:04",
+                              "timestamp":  "2026-12-06T02:21:04+09:00",
+                              "agent_id":  "role10",
+                              "agent_name":  "#10 VFX·타격감팀",
+                              "level":  "info",
+                              "message":  "ZXC 3종 초필살기 VFX 호출/표현 점검 및 #10 희망 오픈소스 도구 요청 정리"
+                          },
+                          {
+                              "id":  "ev_843edc60",
+                              "time":  "02:20:54",
+                              "timestamp":  "2026-12-06T02:20:54+09:00",
+                              "agent_id":  "role6",
+                              "agent_name":  "#06 UI 구현팀",
+                              "level":  "info",
+                              "message":  "Role 6 신규 지시 착수: #4C 1단위 미세조정 + #2 기술표/HUD 필살기 복구 + #6 도구 요청"
+                          },
+                          {
+                              "id":  "ev_10787ab2",
+                              "time":  "17:11:44",
+                              "timestamp":  "2026-12-05T17:11:44+09:00",
+                              "agent_id":  "director",
+                              "agent_name":  "#00 총괄 디렉터 AI",
+                              "level":  "approve",
+                              "message":  "#0 총괄 디렉터 AI: 고폴리곤 카툰 가발 10종 육안 PASS · takeover(32eb476) \u0026 PR #2(3b46db8, PR2_BAD_PATHS=0) 반영 완료"
+                          },
+                          {
+                              "id":  "ev_a502308f",
+                              "time":  "17:11:43",
+                              "timestamp":  "2026-12-05T17:11:43+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "gate_pass",
+                              "message":  "#05 모델링 병합팀: 고폴리곤(14.7K~19.4K) 카툰 가발 10종 3-Pass 360° 검수 및 takeover(32eb476) 통합 완료"
+                          },
+                          {
+                              "id":  "ev_c09913f7",
+                              "time":  "17:09:22",
+                              "timestamp":  "2026-12-05T17:09:22+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "고폴리곤 19K 카툰 가발 10종 정규화 · 안면 캐비티 정리 · 100페어 정합 · 360도/Idle 검증 완료 · 총괄 검수 상정"
+                          },
+                          {
+                              "id":  "ev_d9f390e5",
+                              "time":  "16:51:19",
+                              "timestamp":  "2026-12-05T16:51:19+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "info",
+                              "message":  "고폴리곤 19K 카툰 가발 10종 Blender 4.5 정규화 · 안면 캐비티 정리 · 100페어 정합 착수"
+                          },
+                          {
+                              "id":  "ev_aba78e92",
+                              "time":  "16:50:59",
+                              "timestamp":  "2026-12-05T16:50:59+09:00",
+                              "agent_id":  "role5",
+                              "agent_name":  "#05 모델링 병합팀",
+                              "level":  "dispatch",
+                              "message":  "#05 모델링 병합팀: 고폴리곤 카툰 가발 10종 Blender 정규화·100페어 정합·takeover 연동 및 360° 검증 착수"
+                          },
+                          {
+                              "id":  "ev_56a34a90",
+                              "time":  "16:50:58",
+                              "timestamp":  "2026-12-05T16:50:58+09:00",
+                              "agent_id":  "role2",
+                              "agent_name":  "#02 3D 모델링팀",
+                              "level":  "gate_pass",
+                              "message":  "#02 3D 모델링팀: 고폴리곤(18.6K~19.6K) 카툰 가발 10종 Tripo3D H3.5 전원 생성·추출 완료 (잔액 21,111cr)"
+                          }
+                      ],
+    "live_meta":  {
+                      "repo_branch":  "jungwon/restore-body-skills-ult-agile",
+                      "repo_head":  "0c8df79",
+                      "non_import_changed_count":  0,
+                      "tooling":  {
+                                      "godot":  "4.7.2-stable",
+                                      "blender":  "4.5.10 LTS",
+                                      "python":  "3.13.17"
+                                  },
+                      "published_at":  "2026-12-06T17:15:34+09:00"
+                  }
+}

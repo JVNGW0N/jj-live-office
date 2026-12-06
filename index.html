@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJ SUNLIT ATELIER · 13개 정예 부서 실시간 2.5D 라이브 스튜디오</title>
+  <link rel="stylesheet" href="./office.css?v=20261206-13teams-reorg" />
+</head>
+<body>
+  <div class="atelier-shell">
+    <!-- Floating Editorial Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26">
+            <polygon points="14,2 26,8.5 14,15 2,8.5" fill="var(--accent-terracotta)" />
+            <polygon points="2,8.5 14,15 14,26 2,19.5" fill="var(--accent-ochre)" opacity="0.9" />
+            <polygon points="26,8.5 14,15 14,26 26,19.5" fill="var(--accent-emerald)" opacity="0.88" />
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-kicker mono">JJ ATELIER // 13-TEAM LIVE STUDIO</div>
+          <h1>선릿 아틀리에 2.5D 라이브 오피스</h1>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <span class="live-pill mono" id="sse-badge">
+          <i class="status-dot is-working"></i> LIVE
+        </span>
+        <div class="summary-strip" aria-label="실시간 부서 상태 요약">
+          <span class="sum-chip is-work-chip"><i class="status-dot is-working"></i>작업중 <strong id="count-working">0</strong></span>
+          <span class="sum-sep">·</span>
+          <span class="sum-chip"><i class="status-dot is-shipped"></i>완료 <strong id="count-shipped">0</strong></span>
+          <span class="sum-sep">·</span>
+          <span class="sum-chip"><i class="status-dot is-standby"></i>대기 <strong id="count-standby">0</strong></span>
+          <span class="sum-sep" id="blocked-sep" hidden>·</span>
+          <span class="sum-chip is-alert" id="blocked-chip" hidden><i class="status-dot is-blocked"></i>차단 <strong id="count-blocked">0</strong></span>
+        </div>
+        <span class="meta-chip mono" id="meta-branch">main</span>
+        <span class="meta-chip mono hide-md" id="meta-stack">Godot 4.7.2 · Blender 4.5</span>
+      </div>
+
+      <div class="topbar-right">
+        <span class="sync-stamp mono" id="meta-updated">--:--:--</span>
+        <button type="button" class="tool-btn" id="theme-toggle" title="주간 아틀리에 / 야간 로프트 전환">
+          🌙 야간 로프트
+        </button>
+        <button type="button" class="tool-btn is-accent" id="drill-btn" title="대기·완료 부서를 임시로 책상에 착석시켜 전 부서 작업 모션을 미리 봅니다 (실제 상태 유지)">
+          소집 테스트
+        </button>
+      </div>
+    </header>
+
+    <!-- Live Active Missions Spotlight Strip (1-second glance at who is working RIGHT NOW) -->
+    <section class="active-banner" id="active-banner" aria-label="현재 작업 중인 부서 실시간 브리핑">
+      <div class="active-banner-head">
+        <span class="live-pulse-tag mono"><i class="pulse-dot"></i> NOW WORKING</span>
+        <span class="active-banner-sub" id="active-banner-sub">실시간 가동 중인 부서 현황을 불러오는 중...</span>
+      </div>
+      <div class="active-chips" id="active-chips"></div>
+    </section>
+
+    <!-- Main Workbench: Hero Isometric Diorama + Right Editorial Inspector -->
+    <main class="workspace">
+      <section class="studio-grid">
+        <!-- Left Hero Stage -->
+        <div class="hero-column">
+          <article class="stage-card" id="stage-card">
+            <div class="stage-toolbar">
+              <div class="stage-caption">
+                <span class="stage-badge mono">2.5D LOFT · 13 TEAMS</span>
+                <span class="stage-hint">부서별 전용 홀로그램·작업 모션 실시간 연동 · 책상·아바타 클릭 시 상세 포커스</span>
+              </div>
+              <div class="filter-pills" role="tablist" aria-label="상태 필터">
+                <button type="button" class="filter-btn is-active" data-filter="all">전체 <span class="mono" id="pill-all">13</span></button>
+                <button type="button" class="filter-btn" data-filter="working">작업중 <span class="mono" id="pill-working">0</span></button>
+                <button type="button" class="filter-btn" data-filter="shipped">완료 <span class="mono" id="pill-shipped">0</span></button>
+                <button type="button" class="filter-btn" data-filter="standby">대기 <span class="mono" id="pill-standby">0</span></button>
+                <button type="button" class="filter-btn" data-filter="blocked" id="pill-blocked-btn" hidden>차단 <span class="mono" id="pill-blocked">0</span></button>
+              </div>
+            </div>
+
+            <div class="diorama-viewport" id="floorplan-viewport">
+              <svg id="floorplan-svg" viewBox="0 0 1200 720" role="img" aria-label="JJ 선릿 아틀리에 13개 정예 부서 2.5D 아이소메트릭 라이브 오피스 디오라마"></svg>
+
+              <!-- Floating Warm Hover Speech Tooltip -->
+              <div class="speech-tooltip" id="speech-bubble" hidden>
+                <div class="speech-top">
+                  <span class="speech-code mono" id="speech-code">#00</span>
+                  <span class="speech-name" id="speech-dept">총괄 디렉터 AI</span>
+                  <span class="speech-state mono" id="speech-status">WORKING</span>
+                </div>
+                <p class="speech-quote" id="speech-text"></p>
+                <div class="speech-task" id="speech-task"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Live Department Activity Grid (13 Public Departments Board) -->
+          <section class="dept-board" aria-label="실시간 부서 현황 보드 (13개 정예 부서)">
+            <div class="dept-board-head">
+              <div class="dept-board-title">
+                <span class="deck-dot is-terracotta"></span>
+                <h2>실시간 부서 현황 보드</h2>
+                <span class="deck-sub mono">LIVE DEPARTMENT ACTIVITY GRID · 13 TEAMS</span>
+              </div>
+              <span class="board-legend mono">WORKING 우선 정렬 · 카드 클릭 시 2.5D 책상 포커스</span>
+            </div>
+            <div class="dept-grid" id="roster-dock"></div>
+          </section>
+        </div>
+
+        <!-- Right Editorial Inspector Dossier -->
+        <aside class="inspector-card" aria-label="선택된 부서 상세 인스펙터">
+          <div class="insp-top">
+            <div class="insp-id-wrap">
+              <span class="insp-swatch" id="insp-swatch"></span>
+              <span class="insp-code mono" id="insp-code">#00</span>
+              <span class="insp-updated mono" id="insp-updated">--:--</span>
+            </div>
+            <span class="insp-status mono" id="insp-status" data-status="working">WORKING</span>
+          </div>
+
+          <h2 class="insp-name" id="insp-title">총괄 디렉터 AI</h2>
+          <p class="insp-role mono" id="insp-role">EXECUTIVE DIRECTOR</p>
+
+          <div class="insp-presence" id="insp-agent-state">🪑 메자닌 착석 · 총괄 지휘 중</div>
+
+          <div class="insp-chips">
+            <div class="insp-chip-box">
+              <span class="chip-k mono">MODEL</span>
+              <strong class="chip-v mono" id="insp-model">GEMINI 4 NEON</strong>
+            </div>
+            <div class="insp-chip-box">
+              <span class="chip-k mono">GATE</span>
+              <strong class="chip-v mono" id="insp-gate">director_audit_all</strong>
+            </div>
+          </div>
+
+          <div class="insp-block">
+            <h3 class="block-label mono">CURRENT TASK</h3>
+            <p class="insp-task-text" id="insp-task">-</p>
+          </div>
+
+          <div class="insp-block">
+            <h3 class="block-label mono">LIVE SPEECH</h3>
+            <blockquote class="insp-speech-box" id="insp-speech">-</blockquote>
+          </div>
+
+          <div class="insp-block">
+            <h3 class="block-label mono">DELIVERABLES</h3>
+            <ul class="insp-deliverables" id="insp-deliverables"></ul>
+          </div>
+
+          <div class="insp-block">
+            <h3 class="block-label mono">WRITE ALLOWLIST</h3>
+            <div class="insp-allowlist" id="insp-allowlist"></div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Bottom 2-Column Studio Log Deck -->
+      <section class="log-deck">
+        <!-- Left: Vertical Rail Live Activity Timeline -->
+        <article class="deck-card">
+          <div class="deck-head">
+            <div class="deck-title-wrap">
+              <span class="deck-dot is-emerald"></span>
+              <h2>실시간 타임라인</h2>
+              <span class="deck-sub mono">LIVE ACTIVITY STREAM</span>
+            </div>
+            <span class="deck-count mono" id="feed-count">0 EVENTS</span>
+          </div>
+          <ol class="timeline-list" id="activity-feed"></ol>
+        </article>
+
+        <!-- Right: Command Relay & Quick Memo Chat Cards -->
+        <article class="deck-card">
+          <div class="deck-head">
+            <div class="deck-title-wrap">
+              <span class="deck-dot is-terracotta"></span>
+              <h2>대표님 지시 메모함</h2>
+              <span class="deck-sub mono">COMMAND RELAY</span>
+            </div>
+            <div class="deck-actions">
+              <span class="deck-count mono" id="cmd-count">0 LOGS</span>
+              <button type="button" class="clear-btn mono" id="clear-cmd-btn" title="메모함 로그 전체 비우기">
+                비우기
+              </button>
+            </div>
+          </div>
+          <div class="relay-stream" id="command-list"></div>
+          <form class="memo-composer" id="note-form">
+            <input
+              type="text"
+              id="note-input"
+              placeholder="아틀리에 지시 메모를 남기세요 (Enter로 즉시 기록)..."
+              maxlength="300"
+              autocomplete="off"
+            />
+            <button type="submit">메모 전송</button>
+          </form>
+          <div class="memo-feedback mono" id="note-feedback" aria-live="polite"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="./office.js?v=20261206-13teams-reorg"></script>
+</body>
+</html>
